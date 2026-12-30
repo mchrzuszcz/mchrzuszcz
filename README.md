@@ -17,4 +17,4 @@ This GitHub is mostly where I build things for fun. A tester's instinct carries 
 - **Screenshot-to-test-case tooling:** multimodal workflows turning UI screenshots, Figma frames, and recordings into structured test cases.
 - **Creative side quests:** AI-assisted 2D browser games and automated media/publishing pipelines.
 
-Find me on [LinkedIn](https://www.linkedin.com/in/maciej-chrzuszcz-334a43b4/).
+Find me on [LinkedIn](https://www.linkedin.com/in/maciej-chrzuszcz/).
